@@ -1,0 +1,70 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE configs
+.vscode/
+.idea/
+*.sublime-*
+
+# Log files
+*.log
+
+# Scraped raw data
+data/raw/*
+!data/raw/.gitkeep  # keep folder but ignore contents
+
+# Compiled binary extensions
+*.so
+
+# Packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.cache/
+coverage.xml
+*.cover
+nosetests.xml
+*.pytest_cache/
+.hypothesis/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+
+# Linting
+pylint-report.txt
+pylint-global.txt
+
+# Misc
+pip-log.txt
+.history/

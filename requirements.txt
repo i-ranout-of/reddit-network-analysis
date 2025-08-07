@@ -1,0 +1,9 @@
+praw
+pandas
+matplotlib
+networkx
+nltk
+textblob
+streamlit
+plotly
+pyvis
